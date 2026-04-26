@@ -1,0 +1,30 @@
+{
+  "Input": [
+    {
+      "ItemId": "Axis",
+      "Quantity": 1
+    },
+    {
+      "ResourceTypeId": "Wood_Trunk",
+      "Quantity": 1
+    },
+    {
+      "ItemId": "Ingredient_Fibre",
+      "Quantity": 20
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Windmill",
+    "Quantity": 1
+  },
+  "BenchRequirement": [
+    {
+      "Id": "Workbench",
+      "Type": "Crafting",
+      "Categories": [
+        "Workbench_Crafting"
+      ]
+    }
+  ],
+  "Seconds": 1
+}

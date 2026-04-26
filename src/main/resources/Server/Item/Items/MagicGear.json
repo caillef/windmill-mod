@@ -1,0 +1,371 @@
+{
+  "TranslationProperties": {
+    "Name": "windmill.items.MagicGear.name"
+  },
+  "Icon": "Icons/ItemsGenerated/MagicGear.png",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModelTexture": [
+      {
+        "Texture": "Resources/Textures/T_MagicGear.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1,
+    "Flags": {
+      "IsStackable": false,
+      "IsUsable": false
+    },
+    "RandomRotation": "None",
+    "Gathering": {
+      "Soft": {}
+    },
+    "BlockSoundSetId": "Wood",
+    "CustomModel": "Resources/Models/MagicGear.blockymodel",
+    "RequiresAlphaBlending": false,
+    "State": {
+      "Definitions": {
+        "TurningRight_Horizontal": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Rotate4.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_Horizontal1": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Rotate1.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_Horizontal2": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Rotate2.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_Horizontal4": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Rotate4.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_Horizontal8": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Rotate8.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_Horizontal16": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Rotate16.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_Horizontal32": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Rotate32.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningLeft_Horizontal": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/CounterRotate4.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_Horizontal1": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/CounterRotate1.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_Horizontal2": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/CounterRotate2.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_Horizontal4": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/CounterRotate4.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_Horizontal8": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/CounterRotate8.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_Horizontal16": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/CounterRotate16.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_Horizontal32": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/CounterRotate32.blockyanim",
+          "Looping": true
+        },
+        "TurningRight_VerticalNS": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningRight_VerticalNS4.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_VerticalNS1": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningRight_VerticalNS1.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_VerticalNS2": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningRight_VerticalNS2.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_VerticalNS4": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningRight_VerticalNS4.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_VerticalNS8": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningRight_VerticalNS8.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_VerticalNS16": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningRight_VerticalNS16.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_VerticalNS32": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningRight_VerticalNS32.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningLeft_VerticalNS": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningLeft_VerticalNS4.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_VerticalNS1": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningLeft_VerticalNS1.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_VerticalNS2": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningLeft_VerticalNS2.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_VerticalNS4": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningLeft_VerticalNS4.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_VerticalNS8": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningLeft_VerticalNS8.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_VerticalNS16": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningLeft_VerticalNS16.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_VerticalNS32": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningLeft_VerticalNS32.blockyanim",
+          "Looping": true
+        },
+        "TurningRight_VerticalWE": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningRight_VerticalWE4.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_VerticalWE1": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningRight_VerticalWE1.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_VerticalWE2": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningRight_VerticalWE2.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_VerticalWE4": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningRight_VerticalWE4.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_VerticalWE8": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningRight_VerticalWE8.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_VerticalWE16": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningRight_VerticalWE16.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningRight_VerticalWE32": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningRight_VerticalWE32.blockyanim",
+          "Looping": true,
+          "Opacity": "Solid",
+          "Material": "Empty"
+        },
+        "TurningLeft_VerticalWE": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningLeft_VerticalWE4.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_VerticalWE1": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningLeft_VerticalWE1.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_VerticalWE2": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningLeft_VerticalWE2.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_VerticalWE4": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningLeft_VerticalWE4.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_VerticalWE8": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningLeft_VerticalWE8.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_VerticalWE16": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningLeft_VerticalWE16.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_VerticalWE32": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/TurningLeft_VerticalWE32.blockyanim",
+          "Looping": true
+        }
+      }
+    },
+    "CustomModelAnimation": "Resources/Models/Rotate2.blockyanim",
+    "VariantRotation": "DoublePipe",
+    "Looping": true,
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "ChangeState",
+            "Changes": {
+              "TurningRight_Horizontal": "TurningRight_Horizontal2",
+              "TurningRight_Horizontal1": "TurningRight_Horizontal2",
+              "TurningRight_Horizontal2": "TurningRight_Horizontal4",
+              "TurningRight_Horizontal4": "TurningRight_Horizontal8",
+              "TurningRight_Horizontal8": "TurningRight_Horizontal16",
+              "TurningRight_Horizontal16": "TurningRight_Horizontal32",
+              "TurningRight_Horizontal32": "TurningRight_Horizontal1",
+              "TurningLeft_Horizontal": "TurningLeft_Horizontal2",
+              "TurningLeft_Horizontal1": "TurningLeft_Horizontal2",
+              "TurningLeft_Horizontal2": "TurningLeft_Horizontal4",
+              "TurningLeft_Horizontal4": "TurningLeft_Horizontal8",
+              "TurningLeft_Horizontal8": "TurningLeft_Horizontal16",
+              "TurningLeft_Horizontal16": "TurningLeft_Horizontal32",
+              "TurningLeft_Horizontal32": "TurningLeft_Horizontal1",
+              "TurningRight_VerticalNS": "TurningRight_VerticalNS2",
+              "TurningRight_VerticalNS1": "TurningRight_VerticalNS2",
+              "TurningRight_VerticalNS2": "TurningRight_VerticalNS4",
+              "TurningRight_VerticalNS4": "TurningRight_VerticalNS8",
+              "TurningRight_VerticalNS8": "TurningRight_VerticalNS16",
+              "TurningRight_VerticalNS16": "TurningRight_VerticalNS32",
+              "TurningRight_VerticalNS32": "TurningRight_VerticalNS1",
+              "TurningLeft_VerticalNS": "TurningLeft_VerticalNS2",
+              "TurningLeft_VerticalNS1": "TurningLeft_VerticalNS2",
+              "TurningLeft_VerticalNS2": "TurningLeft_VerticalNS4",
+              "TurningLeft_VerticalNS4": "TurningLeft_VerticalNS8",
+              "TurningLeft_VerticalNS8": "TurningLeft_VerticalNS16",
+              "TurningLeft_VerticalNS16": "TurningLeft_VerticalNS32",
+              "TurningLeft_VerticalNS32": "TurningLeft_VerticalNS1",
+              "TurningRight_VerticalWE": "TurningRight_VerticalWE2",
+              "TurningRight_VerticalWE1": "TurningRight_VerticalWE2",
+              "TurningRight_VerticalWE2": "TurningRight_VerticalWE4",
+              "TurningRight_VerticalWE4": "TurningRight_VerticalWE8",
+              "TurningRight_VerticalWE8": "TurningRight_VerticalWE16",
+              "TurningRight_VerticalWE16": "TurningRight_VerticalWE32",
+              "TurningRight_VerticalWE32": "TurningRight_VerticalWE1",
+              "TurningLeft_VerticalWE": "TurningLeft_VerticalWE2",
+              "TurningLeft_VerticalWE1": "TurningLeft_VerticalWE2",
+              "TurningLeft_VerticalWE2": "TurningLeft_VerticalWE4",
+              "TurningLeft_VerticalWE4": "TurningLeft_VerticalWE8",
+              "TurningLeft_VerticalWE8": "TurningLeft_VerticalWE16",
+              "TurningLeft_VerticalWE16": "TurningLeft_VerticalWE32",
+              "TurningLeft_VerticalWE32": "TurningLeft_VerticalWE1",
+              "default": "TurningRight_Horizontal2"
+            },
+            "UpdateBlockState": false
+          }
+        ]
+      }
+    },
+    "PlacementSettings": {
+      "RotationMode": "BlockNormal",
+      "BlockPreviewVisibility": "Default",
+      "AllowRotationKey": true
+    }
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Deco"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  },
+  "Animation": "Resources/Models/Rotate.blockyanim"
+}

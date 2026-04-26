@@ -1,15 +1,15 @@
 {
-    "Group": "Example",
-    "Name": "ExamplePlugin",
+    "Group": "caillef",
+    "Name": "Windmill",
     "Version": "0.0.2",
-    "Description": "An example plugin for HyTale!",
+    "Description": "Gear & windmill rotation system for Hytale",
     "Authors": [
         {
-            "Name": "It's you!"
+            "Name": "caillef"
         }
     ],
     "Website": "example.org",
-    "ServerVersion": "2026.02.17-255364b8e",
+    "ServerVersion": "2026.03.26-89796e57b",
     "Dependencies": {
         
     },
@@ -17,6 +17,6 @@
         
     },
     "DisabledByDefault": false,
-    "Main": "org.example.plugin.ExamplePlugin",
+    "Main": "com.caillef.windmill.WindmillPlugin",
     "IncludesAssetPack": true
 }

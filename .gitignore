@@ -60,4 +60,4 @@ desktop.ini
 
 # Template specific
 libs/HytaleServer.jar
-buildSrc/
+buildSrc/.claude/

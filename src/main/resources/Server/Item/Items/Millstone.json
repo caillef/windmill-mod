@@ -1,0 +1,175 @@
+{
+  "TranslationProperties": {
+    "Name": "windmill.items.Millstone.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Millstone.png",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModelTexture": [
+      {
+        "Texture": "Resources/Textures/T_Millstone.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1,
+    "Flags": {
+      "IsStackable": false
+    },
+    "RandomRotation": "None",
+    "Gathering": {
+      "Soft": {}
+    },
+    "BlockSoundSetId": "Wood",
+    "CustomModel": "Resources/Models/Millstone.blockymodel",
+    "RequiresAlphaBlending": false,
+    "State": {
+      "Definitions": {
+        "TurningRight_Horizontal": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Rotate4.blockyanim",
+          "Looping": true
+        },
+        "TurningRight_Horizontal1": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Rotate1.blockyanim",
+          "Looping": true
+        },
+        "TurningRight_Horizontal2": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Rotate2.blockyanim",
+          "Looping": true
+        },
+        "TurningRight_Horizontal4": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Rotate4.blockyanim",
+          "Looping": true
+        },
+        "TurningRight_Horizontal8": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Rotate8.blockyanim",
+          "Looping": true
+        },
+        "TurningRight_Horizontal16": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Rotate16.blockyanim",
+          "Looping": true
+        },
+        "TurningRight_Horizontal32": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Rotate32.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_Horizontal": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/CounterRotate4.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_Horizontal1": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/CounterRotate1.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_Horizontal2": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/CounterRotate2.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_Horizontal4": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/CounterRotate4.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_Horizontal8": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/CounterRotate8.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_Horizontal16": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/CounterRotate16.blockyanim",
+          "Looping": true
+        },
+        "TurningLeft_Horizontal32": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/CounterRotate32.blockyanim",
+          "Looping": true
+        },
+        "Static_Horizontal": {
+          "DrawType": "Model",
+          "CustomModelAnimation": "Resources/Models/Static_Horizontal.blockyanim",
+          "Looping": false
+        }
+      }
+    },
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "ChangeState",
+            "Changes": {}
+          }
+        ]
+      }
+    },
+    "PlacementSettings": {
+      "BlockPreviewVisibility": "Default",
+      "RotationMode": "BlockNormal",
+      "AllowRotationKey": true
+    },
+    "VariantRotation": "DoublePipe"
+  },
+  "PlayerAnimationsId": "Block",
+  "Particles": [
+    {
+      "SystemId": "Smoke_Black"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Deco"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  },
+  "Animation": "Resources/Models/Rotate.blockyanim",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock",
+        "ItemId": "",
+        "Quantity": 4
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Millstone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Workbench",
+        "Categories": [
+          "Tools"
+        ]
+      }
+    ],
+    "RequiredMemoriesLevel": 1
+  }
+}
